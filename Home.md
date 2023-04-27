@@ -1,3 +1,4 @@
 Welcome to the UpbitAnalyzer wiki!
 
-[[Commit Rules]]
+주요 항목
+- [[Commit Rules]]
