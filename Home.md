@@ -1,3 +1,3 @@
 Welcome to the UpbitAnalyzer wiki!
 
-commit Rules
+[[Commit Rules]]
